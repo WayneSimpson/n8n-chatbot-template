@@ -9,7 +9,7 @@
             --chat--color-font: var(--n8n-chat-font-color, #333333);
             font-family: 'Geist Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
         }
-
+//EDIT below for mobile
         .n8n-chat-widget .chat-container {
             position: fixed;
             bottom: 20px;
@@ -194,7 +194,7 @@
             color: var(--chat--color-font);
             resize: none;
             font-family: inherit;
-            font-size: 14px;
+            font-size: 16px;
         }
 
         .n8n-chat-widget .chat-input textarea::placeholder {
@@ -271,6 +271,7 @@
         .n8n-chat-widget .chat-footer a:hover {
             opacity: 1;
         }
+
     `;
 
     // Load Geist font
